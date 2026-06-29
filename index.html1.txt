@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Curtis' Squish Shop</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #f7f7f7; margin: 0; padding: 0; }
+        header { background: #ff66cc; padding: 20px; text-align: center; color: white; }
+        .container { width: 90%; max-width: 800px; margin: 30px auto; background: white; padding: 20px; border-radius: 10px; }
+        .product { border-bottom: 1px solid #ddd; padding: 15px 0; }
+        .product:last-child { border-bottom: none; }
+        .buy-btn {
+            display: inline-block;
+            background: #ff66cc;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .buy-btn:hover { background: #ff4db3; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Curtis' Squish Shop</h1>
+    <p>Get your favorite squishes today!</p>
+</header>
+
+<div class="container">
+    <h2>Available Squishes</h2>
+
+    <div class="product">
+        <h3>Classic NeeDoh Squish</h3>
+        <p>Soft, stretchy, and perfect for stress relief.</p>
+        <p><strong>Price: $5.00</strong></p>
+        <a class="buy-btn" href="YOUR-LINK-HERE">Buy Now</a>
+    </div>
+
+    <div class="product">
+        <h3>Color-Changing Squish</h3>
+        <p>Changes color when squeezed—super fun.</p>
+        <p><strong>Price: $7.00</strong></p>
+        <a class="buy-btn" href="YOUR-LINK-HERE">Buy Now</a>
+    </div>
+
+    <div class="product">
+        <h3>Jumbo Squish Ball</h3>
+        <p>Extra large and extra satisfying.</p>
+        <p><strong>Price: $10.00</strong></p>
+        <a class="buy-btn" href="YOUR-LINK-HERE">Buy Now</a>
+    </div>
+</div>
+
+</body>
+</html>
